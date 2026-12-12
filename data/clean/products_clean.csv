@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,cost_price
+PROD-001,Wireless Mouse,Electronics,10635.56,7207.62
+PROD-002,Mechanical Keyboard,Electronics,6615.84,4363.16
+PROD-003,USB-C Hub,Electronics,18026.59,11772.81
+PROD-004,Noise Cancelling Headphones,Electronics,1217.29,751.89
+PROD-005,27-inch Monitor,Electronics,10586.51,6415.0
+PROD-006,Webcam HD,Electronics,16867.83,10708.96
+PROD-007,Portable SSD 1TB,Electronics,14194.05,8928.97
+PROD-008,Bluetooth Speaker,Electronics,24918.48,16859.58
+PROD-009,Smartwatch,Electronics,9313.81,6094.6
+PROD-010,Laptop Stand,Electronics,8220.28,4957.02
+PROD-011,Ergonomic Chair,Furniture,13317.58,8291.21
+PROD-012,Standing Desk,Furniture,13680.4,10516.15
+PROD-013,Bookshelf 5-Tier,Furniture,12794.75,7600.78
+PROD-014,LED Desk Lamp,Furniture,13608.56,8350.14
+PROD-015,Study Table,Furniture,11105.06,8049.48
+PROD-016,Filing Cabinet,Furniture,11226.08,8706.02
+PROD-017,Visitor Chair,Furniture,15188.16,9388.36
+PROD-018,Wall Shelf,Furniture,7262.8,4499.46
+PROD-019,Monitor Riser,Furniture,13094.71,7583.33
+PROD-020,Footrest,Furniture,1964.66,1105.2
+PROD-021,A4 Paper Ream,Office Supplies,801.13,614.58
+PROD-022,Gel Pen Pack,Office Supplies,1630.89,1179.37
+PROD-023,Spiral Notebook,Office Supplies,346.21,191.39
+PROD-024,Whiteboard Marker,Office Supplies,782.41,516.47
+PROD-025,Desk Organizer,Office Supplies,917.69,708.52
+PROD-026,Stapler Heavy Duty,Office Supplies,705.95,528.19
+PROD-027,Sticky Notes Pack,Office Supplies,373.81,211.21
+PROD-028,File Folder Set,Office Supplies,1280.19,874.0
+PROD-029,Calculator,Office Supplies,1747.48,1022.1
+PROD-030,Paper Shredder,Office Supplies,2046.74,1572.51
+PROD-031,Cotton Polo T-Shirt,Clothing,840.72,510.39
+PROD-032,Formal Shirt,Clothing,2732.29,1764.29
+PROD-033,Denim Jeans,Clothing,2884.51,1996.76
+PROD-034,Running Shoes,Clothing,3602.77,2296.72
+PROD-035,Winter Jacket,Clothing,4134.02,2556.44
+PROD-036,Backpack 30L,Clothing,2854.1,1851.26
+PROD-037,Sports Cap,Clothing,2774.52,1564.42
+PROD-038,Casual Sneakers,Clothing,4340.44,2486.31
+PROD-039,Hoodie,Clothing,3550.95,2463.89
+PROD-040,Travel Duffel,Clothing,1558.58,886.32

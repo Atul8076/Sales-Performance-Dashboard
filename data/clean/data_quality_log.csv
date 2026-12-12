@@ -1,0 +1,7 @@
+issue,rule_applied,rows_affected
+Inconsistent casing and leading/trailing spaces in region,Applied .str.strip().str.title() to standardize region names,25
+Missing (Null) region values in orders,Imputed missing region using matching customer_id from customers.csv,25
+Missing (Null) discount values in orders,Filled missing discount values with 0.0 (no discount assumed),15
+Inconsistent date formats (DD/MM/YYYY mixed with YYYY-MM-DD),Parsed mixed dates with dayfirst=True and formatted as ISO YYYY-MM-DD,30
+Negative sales_amount values due to sign entry errors,Converted negative sales_amount values to positive using abs(),20
+Duplicate order records with identical order_id,Removed duplicate order_id rows while retaining the first record,35

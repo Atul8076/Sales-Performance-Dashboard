@@ -1,0 +1,201 @@
+customer_id,customer_name,segment,region,city
+CUST-0001,Customer_0001,Corporate,North,Delhi
+CUST-0002,Customer_0002,Consumer,South,Chennai
+CUST-0003,Customer_0003,Corporate,North,Delhi
+CUST-0004,Customer_0004,Consumer,North,Delhi
+CUST-0005,Customer_0005,Corporate,South,Bengaluru
+CUST-0006,Customer_0006,Consumer,West,Pune
+CUST-0007,Customer_0007,Corporate,East,Kolkata
+CUST-0008,Customer_0008,Consumer,South,Kochi
+CUST-0009,Customer_0009,Home Office,South,Chennai
+CUST-0010,Customer_0010,Consumer,East,Kolkata
+CUST-0011,Customer_0011,Home Office,North,Lucknow
+CUST-0012,Customer_0012,Corporate,East,Kolkata
+CUST-0013,Customer_0013,Consumer,North,Jaipur
+CUST-0014,Customer_0014,Corporate,East,Bhubaneswar
+CUST-0015,Customer_0015,Corporate,North,Delhi
+CUST-0016,Customer_0016,Home Office,East,Kolkata
+CUST-0017,Customer_0017,Consumer,North,Jaipur
+CUST-0018,Customer_0018,Consumer,East,Patna
+CUST-0019,Customer_0019,Corporate,South,Hyderabad
+CUST-0020,Customer_0020,Corporate,North,Ghaziabad
+CUST-0021,Customer_0021,Consumer,South,Chennai
+CUST-0022,Customer_0022,Corporate,East,Patna
+CUST-0023,Customer_0023,Home Office,North,Ghaziabad
+CUST-0024,Customer_0024,Consumer,East,Varanasi
+CUST-0025,Customer_0025,Consumer,South,Hyderabad
+CUST-0026,Customer_0026,Home Office,West,Surat
+CUST-0027,Customer_0027,Consumer,West,Pune
+CUST-0028,Customer_0028,Corporate,South,Hyderabad
+CUST-0029,Customer_0029,Consumer,West,Surat
+CUST-0030,Customer_0030,Consumer,South,Kochi
+CUST-0031,Customer_0031,Consumer,North,Delhi
+CUST-0032,Customer_0032,Corporate,South,Kochi
+CUST-0033,Customer_0033,Corporate,West,Surat
+CUST-0034,Customer_0034,Home Office,West,Ahmedabad
+CUST-0035,Customer_0035,Corporate,North,Delhi
+CUST-0036,Customer_0036,Consumer,East,Bhubaneswar
+CUST-0037,Customer_0037,Consumer,West,Pune
+CUST-0038,Customer_0038,Corporate,East,Patna
+CUST-0039,Customer_0039,Home Office,North,Lucknow
+CUST-0040,Customer_0040,Consumer,South,Chennai
+CUST-0041,Customer_0041,Corporate,South,Bengaluru
+CUST-0042,Customer_0042,Consumer,West,Mumbai
+CUST-0043,Customer_0043,Consumer,East,Bhubaneswar
+CUST-0044,Customer_0044,Consumer,South,Bengaluru
+CUST-0045,Customer_0045,Home Office,West,Mumbai
+CUST-0046,Customer_0046,Corporate,South,Chennai
+CUST-0047,Customer_0047,Corporate,South,Hyderabad
+CUST-0048,Customer_0048,Home Office,West,Pune
+CUST-0049,Customer_0049,Consumer,South,Hyderabad
+CUST-0050,Customer_0050,Home Office,East,Varanasi
+CUST-0051,Customer_0051,Consumer,West,Mumbai
+CUST-0052,Customer_0052,Consumer,North,Lucknow
+CUST-0053,Customer_0053,Consumer,South,Chennai
+CUST-0054,Customer_0054,Consumer,North,Ghaziabad
+CUST-0055,Customer_0055,Consumer,North,Lucknow
+CUST-0056,Customer_0056,Corporate,South,Hyderabad
+CUST-0057,Customer_0057,Corporate,South,Chennai
+CUST-0058,Customer_0058,Corporate,West,Pune
+CUST-0059,Customer_0059,Consumer,West,Pune
+CUST-0060,Customer_0060,Consumer,West,Ahmedabad
+CUST-0061,Customer_0061,Corporate,West,Mumbai
+CUST-0062,Customer_0062,Consumer,North,Delhi
+CUST-0063,Customer_0063,Consumer,East,Kolkata
+CUST-0064,Customer_0064,Consumer,South,Kochi
+CUST-0065,Customer_0065,Consumer,South,Hyderabad
+CUST-0066,Customer_0066,Home Office,North,Jaipur
+CUST-0067,Customer_0067,Corporate,North,Delhi
+CUST-0068,Customer_0068,Home Office,North,Delhi
+CUST-0069,Customer_0069,Consumer,South,Chennai
+CUST-0070,Customer_0070,Home Office,West,Pune
+CUST-0071,Customer_0071,Consumer,North,Ghaziabad
+CUST-0072,Customer_0072,Home Office,West,Ahmedabad
+CUST-0073,Customer_0073,Consumer,West,Ahmedabad
+CUST-0074,Customer_0074,Consumer,West,Pune
+CUST-0075,Customer_0075,Corporate,South,Bengaluru
+CUST-0076,Customer_0076,Consumer,North,Lucknow
+CUST-0077,Customer_0077,Consumer,West,Pune
+CUST-0078,Customer_0078,Consumer,North,Ghaziabad
+CUST-0079,Customer_0079,Consumer,North,Ghaziabad
+CUST-0080,Customer_0080,Corporate,South,Bengaluru
+CUST-0081,Customer_0081,Home Office,West,Ahmedabad
+CUST-0082,Customer_0082,Consumer,South,Hyderabad
+CUST-0083,Customer_0083,Corporate,West,Pune
+CUST-0084,Customer_0084,Consumer,East,Varanasi
+CUST-0085,Customer_0085,Consumer,North,Delhi
+CUST-0086,Customer_0086,Corporate,North,Delhi
+CUST-0087,Customer_0087,Home Office,East,Patna
+CUST-0088,Customer_0088,Consumer,North,Ghaziabad
+CUST-0089,Customer_0089,Home Office,South,Kochi
+CUST-0090,Customer_0090,Corporate,East,Kolkata
+CUST-0091,Customer_0091,Home Office,East,Kolkata
+CUST-0092,Customer_0092,Consumer,South,Hyderabad
+CUST-0093,Customer_0093,Consumer,North,Ghaziabad
+CUST-0094,Customer_0094,Consumer,South,Hyderabad
+CUST-0095,Customer_0095,Consumer,East,Varanasi
+CUST-0096,Customer_0096,Corporate,North,Delhi
+CUST-0097,Customer_0097,Consumer,East,Kolkata
+CUST-0098,Customer_0098,Consumer,South,Hyderabad
+CUST-0099,Customer_0099,Corporate,West,Surat
+CUST-0100,Customer_0100,Home Office,North,Delhi
+CUST-0101,Customer_0101,Home Office,South,Bengaluru
+CUST-0102,Customer_0102,Consumer,South,Kochi
+CUST-0103,Customer_0103,Home Office,East,Bhubaneswar
+CUST-0104,Customer_0104,Consumer,North,Lucknow
+CUST-0105,Customer_0105,Consumer,South,Bengaluru
+CUST-0106,Customer_0106,Home Office,West,Pune
+CUST-0107,Customer_0107,Home Office,South,Chennai
+CUST-0108,Customer_0108,Consumer,South,Kochi
+CUST-0109,Customer_0109,Home Office,East,Varanasi
+CUST-0110,Customer_0110,Consumer,South,Hyderabad
+CUST-0111,Customer_0111,Home Office,North,Jaipur
+CUST-0112,Customer_0112,Consumer,West,Pune
+CUST-0113,Customer_0113,Consumer,West,Ahmedabad
+CUST-0114,Customer_0114,Consumer,South,Chennai
+CUST-0115,Customer_0115,Consumer,South,Kochi
+CUST-0116,Customer_0116,Consumer,North,Lucknow
+CUST-0117,Customer_0117,Home Office,West,Ahmedabad
+CUST-0118,Customer_0118,Consumer,North,Lucknow
+CUST-0119,Customer_0119,Consumer,East,Kolkata
+CUST-0120,Customer_0120,Corporate,West,Ahmedabad
+CUST-0121,Customer_0121,Corporate,East,Varanasi
+CUST-0122,Customer_0122,Home Office,North,Jaipur
+CUST-0123,Customer_0123,Consumer,South,Hyderabad
+CUST-0124,Customer_0124,Corporate,West,Mumbai
+CUST-0125,Customer_0125,Consumer,South,Hyderabad
+CUST-0126,Customer_0126,Corporate,East,Bhubaneswar
+CUST-0127,Customer_0127,Corporate,North,Lucknow
+CUST-0128,Customer_0128,Consumer,West,Ahmedabad
+CUST-0129,Customer_0129,Consumer,East,Patna
+CUST-0130,Customer_0130,Corporate,West,Pune
+CUST-0131,Customer_0131,Corporate,East,Varanasi
+CUST-0132,Customer_0132,Consumer,North,Lucknow
+CUST-0133,Customer_0133,Consumer,West,Ahmedabad
+CUST-0134,Customer_0134,Corporate,West,Pune
+CUST-0135,Customer_0135,Consumer,South,Bengaluru
+CUST-0136,Customer_0136,Home Office,East,Kolkata
+CUST-0137,Customer_0137,Consumer,South,Hyderabad
+CUST-0138,Customer_0138,Consumer,South,Chennai
+CUST-0139,Customer_0139,Corporate,South,Kochi
+CUST-0140,Customer_0140,Consumer,North,Jaipur
+CUST-0141,Customer_0141,Consumer,South,Kochi
+CUST-0142,Customer_0142,Corporate,South,Chennai
+CUST-0143,Customer_0143,Corporate,North,Delhi
+CUST-0144,Customer_0144,Home Office,South,Chennai
+CUST-0145,Customer_0145,Corporate,West,Mumbai
+CUST-0146,Customer_0146,Consumer,North,Jaipur
+CUST-0147,Customer_0147,Home Office,West,Ahmedabad
+CUST-0148,Customer_0148,Home Office,West,Surat
+CUST-0149,Customer_0149,Corporate,West,Pune
+CUST-0150,Customer_0150,Consumer,West,Surat
+CUST-0151,Customer_0151,Corporate,South,Hyderabad
+CUST-0152,Customer_0152,Consumer,West,Pune
+CUST-0153,Customer_0153,Consumer,North,Lucknow
+CUST-0154,Customer_0154,Home Office,East,Bhubaneswar
+CUST-0155,Customer_0155,Consumer,North,Ghaziabad
+CUST-0156,Customer_0156,Corporate,West,Pune
+CUST-0157,Customer_0157,Consumer,North,Jaipur
+CUST-0158,Customer_0158,Consumer,West,Surat
+CUST-0159,Customer_0159,Home Office,West,Surat
+CUST-0160,Customer_0160,Consumer,North,Jaipur
+CUST-0161,Customer_0161,Corporate,East,Bhubaneswar
+CUST-0162,Customer_0162,Consumer,West,Pune
+CUST-0163,Customer_0163,Consumer,East,Varanasi
+CUST-0164,Customer_0164,Corporate,West,Ahmedabad
+CUST-0165,Customer_0165,Home Office,West,Pune
+CUST-0166,Customer_0166,Home Office,South,Bengaluru
+CUST-0167,Customer_0167,Corporate,North,Delhi
+CUST-0168,Customer_0168,Consumer,South,Kochi
+CUST-0169,Customer_0169,Consumer,East,Varanasi
+CUST-0170,Customer_0170,Consumer,West,Ahmedabad
+CUST-0171,Customer_0171,Corporate,West,Ahmedabad
+CUST-0172,Customer_0172,Home Office,West,Ahmedabad
+CUST-0173,Customer_0173,Corporate,West,Mumbai
+CUST-0174,Customer_0174,Consumer,North,Lucknow
+CUST-0175,Customer_0175,Corporate,North,Delhi
+CUST-0176,Customer_0176,Home Office,South,Chennai
+CUST-0177,Customer_0177,Consumer,South,Chennai
+CUST-0178,Customer_0178,Consumer,North,Ghaziabad
+CUST-0179,Customer_0179,Consumer,East,Bhubaneswar
+CUST-0180,Customer_0180,Home Office,North,Ghaziabad
+CUST-0181,Customer_0181,Home Office,North,Delhi
+CUST-0182,Customer_0182,Home Office,West,Surat
+CUST-0183,Customer_0183,Corporate,South,Bengaluru
+CUST-0184,Customer_0184,Corporate,South,Bengaluru
+CUST-0185,Customer_0185,Corporate,East,Kolkata
+CUST-0186,Customer_0186,Corporate,North,Lucknow
+CUST-0187,Customer_0187,Corporate,East,Kolkata
+CUST-0188,Customer_0188,Home Office,East,Kolkata
+CUST-0189,Customer_0189,Consumer,West,Mumbai
+CUST-0190,Customer_0190,Corporate,East,Varanasi
+CUST-0191,Customer_0191,Corporate,West,Pune
+CUST-0192,Customer_0192,Consumer,East,Varanasi
+CUST-0193,Customer_0193,Home Office,East,Bhubaneswar
+CUST-0194,Customer_0194,Home Office,North,Lucknow
+CUST-0195,Customer_0195,Corporate,South,Kochi
+CUST-0196,Customer_0196,Consumer,West,Ahmedabad
+CUST-0197,Customer_0197,Consumer,East,Patna
+CUST-0198,Customer_0198,Consumer,East,Bhubaneswar
+CUST-0199,Customer_0199,Corporate,East,Kolkata
+CUST-0200,Customer_0200,Consumer,South,Bengaluru
