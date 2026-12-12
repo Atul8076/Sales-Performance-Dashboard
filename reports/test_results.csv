@@ -1,0 +1,6 @@
+test_id,test_case,status,details
+TC1,No duplicate order_id keys in cleaned orders,PASS,Duplicates found: 0
+TC2,No missing (NULL) values in required columns,PASS,Total nulls: 0
+TC3,All sales_amount >= 0 and quantity > 0,PASS,Invalid rows: 0
+TC4,Python total sales reconciles with SQL total sales (<0.1% diff),PASS,"Python=37576533.73, SQL=37576533.73, Diff=0.0000%"
+TC5,Every fact order matches valid customer_id and product_id,PASS,"Orphan customers=0, Orphan products=0"
