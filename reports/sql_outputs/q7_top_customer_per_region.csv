@@ -1,0 +1,5 @@
+region,customer_id,customer_name,segment,customer_spend,rnk
+South,CUST-0135,Customer_0135,Consumer,427816.84,1
+West,CUST-0027,Customer_0027,Consumer,412285.18,1
+North,CUST-0127,Customer_0127,Corporate,376779.15,1
+East,CUST-0109,Customer_0109,Home Office,345013.22,1

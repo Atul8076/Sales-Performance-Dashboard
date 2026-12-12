@@ -1,0 +1,13 @@
+category,segment,order_count,total_sales,avg_order_value
+Clothing,Consumer,400,2104645.1,5261.61
+Clothing,Corporate,237,1207017.6,5092.9
+Clothing,Home Office,164,933026.63,5689.19
+Electronics,Consumer,349,7431453.94,21293.56
+Electronics,Corporate,208,4855436.69,23343.45
+Electronics,Home Office,166,4172695.88,25136.72
+Furniture,Consumer,357,7452462.84,20875.25
+Furniture,Corporate,211,4452546.25,21102.11
+Furniture,Home Office,172,3485331.95,20263.56
+Office Supplies,Consumer,360,720977.23,2002.71
+Office Supplies,Corporate,218,434631.75,1993.72
+Office Supplies,Home Office,158,326307.87,2065.24

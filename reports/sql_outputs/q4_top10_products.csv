@@ -1,0 +1,11 @@
+product_id,product_name,category,units_sold,total_revenue,total_profit,revenue_rank
+PROD-008,Bluetooth Speaker,Electronics,150,3401372.52,872435.52,1
+PROD-007,Portable SSD 1TB,Electronics,167,2163173.14,672035.15,2
+PROD-003,USB-C Hub,Electronics,129,2085676.42,566983.93,3
+PROD-014,LED Desk Lamp,Furniture,161,2022912.4,678539.86,4
+PROD-006,Webcam HD,Electronics,131,1974379.5,571505.74,5
+PROD-019,Monitor Riser,Furniture,159,1926886.6,721137.13,6
+PROD-012,Standing Desk,Furniture,147,1863270.48,317396.43,7
+PROD-011,Ergonomic Chair,Furniture,147,1825174.28,606366.41,8
+PROD-017,Visitor Chair,Furniture,129,1768661.2,557562.76,9
+PROD-009,Smartwatch,Electronics,198,1669966.25,463235.45,10

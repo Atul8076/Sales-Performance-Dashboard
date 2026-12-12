@@ -1,0 +1,5 @@
+discount_tier,total_orders,total_sales,total_profit,profit_margin_pct
+No Discount (0%),999,13154568.7,4580097.26,34.82
+Low Discount (5%-10%),1250,15441212.65,4569695.77,29.59
+Medium Discount (15%-20%),601,7603608.13,1635290.24,21.51
+High Discount (>20%),150,1377144.25,106089.17,7.7
